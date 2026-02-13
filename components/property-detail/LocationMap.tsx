@@ -17,7 +17,7 @@ interface LocationMapProps {
 }
 
 export function LocationMap({ coordinates, nearbyPlaces, address }: LocationMapProps) {
-    const mapSrc = `https://www.google.com/maps/embed/v1/place?key=AIzaSyAcaZcqIareHWER8Rcae1YE9IRJKYHOPts&q=${coordinates.lat},${coordinates.lng}&zoom=15`
+    const mapSrc = `https://www.google.com/maps/embed/v1/place?key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY}&q=${coordinates.lat},${coordinates.lng}&zoom=15`
 
     return (
         <div className="space-y-4">
